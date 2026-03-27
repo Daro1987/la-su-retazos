@@ -1,0 +1,178 @@
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: system-ui, sans-serif;
+  background:#f8f6f2;
+  color:#3a3a3a;
+}
+
+/* CONTENEDOR */
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:0 20px;
+}
+
+/* HEADER */
+.header{
+  padding:20px;
+  border-bottom:1px solid #e8dfd3;
+}
+
+.header-container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo a{
+  text-decoration:none;
+  color:#3a3a3a;
+  font-weight:600;
+}
+
+/* NAV */
+.nav{
+  list-style:none;
+  display:flex;
+  gap:15px;
+}
+
+.nav a{
+  text-decoration:none;
+  color:#3a3a3a;
+  font-size:14px;
+}
+
+.nav .active{
+  color:#c8a97e;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:60px 20px 30px;
+}
+
+.hero h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  color:#777;
+}
+
+/* CONTACTO */
+.contacto{
+  padding:60px 20px;
+}
+
+.contacto-container{
+  display:flex;
+  flex-direction:column;
+  gap:40px;
+}
+
+/* FORM */
+.form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.form-group{
+  display:flex;
+  flex-direction:column;
+}
+
+input, textarea{
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  font-size:14px;
+}
+
+textarea{
+  min-height:120px;
+  resize:none;
+}
+
+/* BOTÓN */
+.btn-main{
+  margin-top:10px;
+  padding:14px;
+  background:#c8a97e;
+  color:white;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+/* INFO */
+.contacto-info{
+  text-align:center;
+}
+
+.btn-wsp{
+  display:inline-block;
+  margin:15px 0;
+  padding:10px 16px;
+  background:#25D366;
+  color:white;
+  border-radius:10px;
+  text-decoration:none;
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  padding:20px;
+  font-size:14px;
+  color:#777;
+}
+
+/* DESKTOP */
+@media(min-width:768px){
+
+  .contacto-container{
+    flex-direction:row;
+    align-items:flex-start;
+  }
+
+  .form{
+    flex:1;
+  }
+
+  .contacto-info{
+    flex:1;
+    text-align:left;
+  }
+
+}
+body{
+  background-color:#e9dfd2;
+
+  background-image:
+
+    repeating-linear-gradient(
+      45deg,
+      rgba(110, 80, 50, 0.12),
+      rgba(110, 80, 50, 0.12) 2px,
+      transparent 2px,
+      transparent 12px
+    ),
+
+    repeating-linear-gradient(
+      -45deg,
+      rgba(90, 65, 40, 0.08),
+      rgba(90, 65, 40, 0.08) 2px,
+      transparent 2px,
+      transparent 12px
+    );
+}

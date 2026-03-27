@@ -1,0 +1,195 @@
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: system-ui, sans-serif;
+  color:#3a3a3a;
+
+  background-color:#e9dfd2;
+
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(110, 80, 50, 0.12),
+      rgba(110, 80, 50, 0.12) 2px,
+      transparent 2px,
+      transparent 12px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(90, 65, 40, 0.08),
+      rgba(90, 65, 40, 0.08) 2px,
+      transparent 2px,
+      transparent 12px
+    );
+}
+
+/* CONTENEDOR */
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:0 20px;
+}
+
+/* HEADER */
+.header{
+  padding:20px;
+  border-bottom:1px solid #e8dfd3;
+}
+
+.header-container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+/* NAV */
+.nav{
+  list-style:none;
+  display:flex;
+  gap:15px;
+}
+
+.nav a{
+  text-decoration:none;
+  color:#3a3a3a;
+  font-size:14px;
+}
+
+.nav .active{
+  color:#c8a97e;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:60px 20px 30px;
+}
+
+.hero h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+/* PRODUCTOS */
+.productos{
+  padding:60px 20px;
+  text-align:center;
+}
+
+.productos-sub{
+  margin-bottom:30px;
+  color:#777;
+}
+
+/* GRID */
+.productos-grid{
+  display:grid;
+  gap:20px;
+}
+
+/* CARD */
+.producto-card{
+  background:white;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+  transition:0.3s;
+}
+
+.producto-card:hover{
+  transform:translateY(-5px);
+}
+
+/* IMAGEN (FIX RELEVANTE) */
+.producto-img{
+  position:relative;
+  aspect-ratio: 4/3; /* MUY IMPORTANTE */
+  overflow:hidden;
+}
+
+.producto-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* OVERLAY */
+.overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.4);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  opacity:0;
+  transition:0.3s;
+}
+
+.producto-card:hover .overlay{
+  opacity:1;
+}
+
+/* BOTÓN */
+.btn-overlay{
+  background:#c8a97e;
+  color:white;
+  padding:10px 16px;
+  border-radius:10px;
+  text-decoration:none;
+}
+
+/* INFO */
+.producto-info{
+  padding:15px;
+  text-align:left;
+}
+
+.producto-info h3{
+  margin-bottom:5px;
+}
+
+.producto-info p{
+  font-size:14px;
+  color:#777;
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  padding:20px;
+  color:#777;
+}
+
+/* WHATSAPP */
+.whatsapp-float{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  width:55px;
+  height:55px;
+  background:#25D366;
+  color:white;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+}
+
+/* RESPONSIVE */
+@media(min-width:600px){
+  .productos-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(min-width:900px){
+  .productos-grid{
+    grid-template-columns:repeat(3,1fr);
+  }
+}
