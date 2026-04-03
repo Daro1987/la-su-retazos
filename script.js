@@ -49,7 +49,7 @@ botones.forEach(btn => {
     const nombre = card.dataset.producto;
 
     const mensaje = `Hola! Quiero consultar por ${nombre}`;
-    const url = `https://wa.me/549XXXXXXXXXX?text=${encodeURIComponent(mensaje)}`;
+    const url = `https://wa.me/5491160038896?text=${encodeURIComponent(mensaje)}`;
 
     window.open(url, '_blank');
   });
@@ -77,7 +77,7 @@ botonesWsp.forEach(boton => {
     const producto = boton.getAttribute('data-producto');
 
     const mensaje = `Hola! Quiero consultar por ${producto}. ¿Tenés stock? ¿Qué colores hay? ¿Precio?`;
-    const url = `https://wa.me/549XXXXXXXXXX?text=${encodeURIComponent(mensaje)}`;
+    const url = `https://wa.me/5491160038896?text=${encodeURIComponent(mensaje)}`;
 
     window.open(url, '_blank');
   });

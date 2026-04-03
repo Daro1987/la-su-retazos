@@ -493,63 +493,61 @@ body{
    FOOTER ULTRA PREMIUM
 ========================= */
 
-/* LÍNEA SUPERIOR SUTIL */
-.footer{
-  position:relative;
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
 }
 
-.footer::before{
-  content:"";
-  position:absolute;
-  top:0;
-  left:50%;
-  transform:translateX(-50%);
-  width:80%;
-  height:1px;
-  background:linear-gradient(to right, transparent, #c8a97e, transparent);
+.footer {
+  background-color: #3b2a1a;
+  color: #f5efe6;
+  padding: 40px 20px 20px;
+  margin-top: 60px;
 }
 
-/* ICONOS */
-.footer-icon{
-  display:flex;
-  align-items:center;
-  gap:8px;
-  color:#5a5a5a;
-  text-decoration:none;
-  font-size:14px;
-  transition:0.3s;
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
-/* HOVER MÁS PRO */
-.footer-icon:hover{
-  color:#c8a97e;
-  transform:translateX(4px);
+.footer-col h3,
+.footer-col h4 {
+  margin-bottom: 12px;
+  color: #e8c97e;
 }
 
-/* EFECTO SUAVE EN LINKS */
-.footer-col a{
-  transition: all 0.3s ease;
+.footer-col ul {
+  list-style: none;
+  padding: 0;
 }
 
-/* MICRO ANIMACIÓN */
-.footer-col a:hover{
-  letter-spacing:0.5px;
+.footer-col ul li {
+  margin-bottom: 8px;
 }
 
-/* ANIMACIÓN DE ENTRADA */
-.footer{
-  opacity:0;
-  transform:translateY(40px);
-  animation:footerFade 1s ease forwards;
+.footer-col a {
+  color: #f5efe6;
+  text-decoration: none;
 }
 
-@keyframes footerFade{
-  to{
-    opacity:1;
-    transform:translateY(0);
-  }
+.footer-col a:hover {
+  color: #e8c97e;
 }
 
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #5a3e2b;
+  font-size: 0.85rem;
+  color: #c9b08a;
+}
 /* =========================
    WHATSAPP FLOAT PRO
 ========================= */
@@ -606,5 +604,13 @@ body{
   }
   100%{
     opacity:0;
+  }
+}
+
+/* DESKTOP */
+@media(min-width:768px){
+  .footer-container{
+    flex-direction:row;
+    justify-content:space-between;
   }
 }

@@ -23,17 +23,78 @@ body{
 }
 
 /* =========================
-   HEADER SIMPLE
+   HEADER PREMIUM INTERIOR
 ========================= */
+
 .header{
-  padding:20px;
-  text-align:center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: rgba(255, 249, 242, 0.95);
+  backdrop-filter: blur(8px);
+
+  border-bottom: 1px solid rgba(200, 169, 126, 0.25);
+  box-shadow: 0 4px 18px rgba(90, 65, 40, 0.08);
+
+  padding: 18px 0;
+}
+.header{
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 249, 242, 0.95);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 18px rgba(90, 65, 40, 0.08);
+  padding: 18px 0;
+  border-bottom: 2px solid #c8a97e;
+}
+/* CONTENEDOR */
+.header-container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
 }
 
-.logo{
+/* LOGO */
+.logo a{
   text-decoration:none;
+  color:#5b4634;
+  font-weight:700;
+  font-size:18px;
+  letter-spacing:0.3px;
+}
+
+/* NAV */
+.nav{
+  list-style:none;
+  display:flex;
+  gap:22px;
+  align-items:center;
+}
+
+/* LINKS */
+.nav a{
+  text-decoration:none;
+  color:#6a5542;
+  font-size:15px;
+  font-weight:500;
+  padding:8px 12px;
+  border-radius:10px;
+  transition: all 0.25s ease;
+}
+
+/* HOVER */
+.nav a:hover{
+  background: rgba(200, 169, 126, 0.12);
+  color:#8a6b52;
+}
+
+/* LINK ACTIVO */
+.nav .active{
+  background: rgba(200, 169, 126, 0.18);
+  color:#8a6b52;
   font-weight:600;
-  color:#3a3a3a;
 }
 
 /* =========================
@@ -197,41 +258,143 @@ body{
 }
 
 /* =========================
-   FOOTER
+   FOOTER PREMIUM
 ========================= */
-.footer{
-  text-align:center;
-  padding:30px;
+
+.footer {
+  background: #f1ebe5;
+  padding: 28px 20px 18px; /* ← reducido de 60px/30px */
+  margin-top: 60px;
+}
+
+/* CONTENEDOR */
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px; /* ← reducido de 40px */
+  text-align: center;
+}
+
+/* COLUMNAS */
+.footer-col{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+/* TÍTULOS */
+.footer-col h4{
+  font-size:16px;
+  margin-bottom:10px;
+  color:#3a3a3a;
+}
+
+/* MARCA */
+.footer-brand h3{
+  font-size:22px;
+  margin-bottom:10px;
+}
+
+.footer-brand p{
+  color:#7a7a7a;
+}
+
+/* LINKS */
+.footer-col a{
+  text-decoration:none;
+  color:#5a5a5a;
   font-size:14px;
-  color:#777;
+  transition:0.3s;
+}
+
+.footer-col a:hover{
+  color:#c8a97e;
+  transform:translateX(3px);
+}
+
+/* DIVISOR */
+.footer-divider{
+  height:1px;
+  background:#ddd;
+  margin:40px 0 20px;
+}
+
+/* COPYRIGHT */
+.footer-bottom{
+  text-align:center;
+  font-size:13px;
+  color:#888;
 }
 
 /* =========================
-   DESKTOP PRO
+   FOOTER ULTRA PREMIUM
 ========================= */
-@media(min-width:768px){
 
-  .about-container{
-    gap:70px;
-  }
-
-  .about-text{
-    max-width:700px;
-  }
-
-  .about-text h2{
-    font-size:32px;
-  }
-
-  .about-text p{
-    font-size:18px;
-  }
-
-  .valores-grid{
-    grid-template-columns:repeat(3,1fr);
-  }
-
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
 }
+
+.footer {
+  background-color: #3b2a1a;
+  color: #f5efe6;
+  padding: 40px 20px 20px;
+  margin-top: 60px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  margin-bottom: 12px;
+  color: #e8c97e;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col a {
+  color: #f5efe6;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: #e8c97e;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #5a3e2b;
+  font-size: 0.85rem;
+  color: #c9b08a;
+}
+@media (min-width: 768px) {
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    text-align: left;
+  }
+}
+
 body{
   background-color:#e9dfd2;
 
@@ -253,3 +416,4 @@ body{
       transparent 12px
     );
 }
+

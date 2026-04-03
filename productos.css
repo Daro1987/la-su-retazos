@@ -35,33 +35,80 @@ body{
   padding:0 20px;
 }
 
-/* HEADER */
+/* =========================
+   HEADER PREMIUM INTERIOR
+========================= */
+
 .header{
-  padding:20px;
-  border-bottom:1px solid #e8dfd3;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: rgba(255, 249, 242, 0.95);
+  backdrop-filter: blur(8px);
+
+  border-bottom: 1px solid rgba(200, 169, 126, 0.25);
+  box-shadow: 0 4px 18px rgba(90, 65, 40, 0.08);
+
+  padding: 18px 0;
+}
+.header{
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 249, 242, 0.95);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 18px rgba(90, 65, 40, 0.08);
+  padding: 18px 0;
+  border-bottom: 2px solid #c8a97e;
 }
 
+/* CONTENEDOR */
 .header-container{
   display:flex;
   justify-content:space-between;
   align-items:center;
 }
 
+/* LOGO */
+.logo a{
+  text-decoration:none;
+  color:#5b4634;
+  font-weight:700;
+  font-size:18px;
+  letter-spacing:0.3px;
+}
+
 /* NAV */
 .nav{
   list-style:none;
   display:flex;
-  gap:15px;
+  gap:22px;
+  align-items:center;
 }
 
+/* LINKS */
 .nav a{
   text-decoration:none;
-  color:#3a3a3a;
-  font-size:14px;
+  color:#6a5542;
+  font-size:15px;
+  font-weight:500;
+  padding:8px 12px;
+  border-radius:10px;
+  transition: all 0.25s ease;
 }
 
+/* HOVER */
+.nav a:hover{
+  background: rgba(200, 169, 126, 0.12);
+  color:#8a6b52;
+}
+
+/* LINK ACTIVO */
 .nav .active{
-  color:#c8a97e;
+  background: rgba(200, 169, 126, 0.18);
+  color:#8a6b52;
+  font-weight:600;
 }
 
 /* HERO */
@@ -164,7 +211,54 @@ body{
   padding:20px;
   color:#777;
 }
+.footer {
+  background-color: #3b2a1a;
+  color: #f5efe6;
+  padding: 40px 20px 20px;
+  margin-top: 60px;
+}
 
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  margin-bottom: 12px;
+  color: #e8c97e;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col a {
+  color: #f5efe6;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: #e8c97e;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #5a3e2b;
+  font-size: 0.85rem;
+  color: #c9b08a;
+}
 /* WHATSAPP */
 .whatsapp-float{
   position:fixed;
